@@ -1,0 +1,22 @@
+{
+    "name": "obsidian-autocomplete",
+    "version": "1.0.0",
+    "description": "An Obsidian plugin for word autocompletion based on words in the current note.",
+    "main": "main.js",
+    "scripts": {
+        "dev": "node esbuild.config.mjs",
+        "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+        "version": "node version-bump.mjs && git add manifest.json versions.json"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/node": "^16.11.6",
+        "obsidian": "latest",
+        "esbuild": "0.17.3",
+        "typescript": "4.7.4",
+        "tslib": "2.4.0",
+        "builtins": "^5.0.1"
+    }
+}
