@@ -1,0 +1,10 @@
+{
+	"id": "autocomplete4file",
+	"name": "Autocomplete for current file",
+	"version": "1.0.0",
+	"minAppVersion": "0.12.0",
+	"description": "Provides autocompletion based on words in the current file.",
+	"author": "dstarod",
+	"authorUrl": "https://dstarod.github.io",
+	"isDesktopOnly": false
+}
